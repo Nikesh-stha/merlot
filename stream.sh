@@ -24,4 +24,4 @@ fi
 # 4. Loop Playback
 ffmpeg -re -stream_loop -1 -i "$FINAL_PATH" \
   -c:v copy -c:a copy \
-  -f null -
+  -f flv "$OUTPUT_URL"
